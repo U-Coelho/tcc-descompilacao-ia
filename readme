@@ -1,0 +1,75 @@
+# Efetividade e limitações da IA generativa na descompilação de software
+
+**Trabalho de Conclusão de Curso em Engenharia de Software**  
+**Etapa atual:** planejamento da pesquisa para o ano letivo de 2027.
+
+Uma função reconstruída por inteligência artificial pode ser fácil de ler e até compilar, mas ainda produzir resultados diferentes dos esperados. Este TCC investiga como os estudos de descompilação avaliam essas diferenças e o que cada medida permite concluir sobre a qualidade do código reconstruído.
+
+## Equipe
+
+| Integrante | Responsabilidades previstas |
+| --- | --- |
+| João Paulo Andrade Coelho | Organizar as referências e redigir a introdução e a questão de pesquisa. |
+| Vitor Hugo Fernandes Costa | Montar o quadro comparativo e redigir a primeira síntese dos resultados. |
+
+Os dois integrantes participarão da leitura dos estudos, da conferência do quadro e da revisão do artigo.
+
+**Sugestão de orientador:** Prof. Marcio Maestrelo Funes. A orientação ainda não foi confirmada.
+
+## Questão de pesquisa
+
+> Quais evidências de efetividade e quais limitações da IA generativa na descompilação de software os estudos selecionados apresentam quanto à recompilação, aos testes funcionais e à legibilidade do código?
+
+## Objetivos
+
+O objetivo geral é analisar as evidências de efetividade e as limitações da IA generativa na descompilação de software, comparando os métodos de avaliação e os resultados das publicações selecionadas.
+
+Para isso, a dupla pretende:
+
+1. Identificar os métodos de descompilação, os conjuntos de avaliação e os indicadores usados nos três estudos empíricos.
+2. Comparar o que cada estudo permite concluir sobre recompilação, aprovação em testes funcionais e legibilidade.
+3. Organizar e conferir um quadro com os resultados, as fontes, as limitações e os aspectos não avaliados ou não informados.
+
+## Metodologia
+
+A pesquisa é **bibliográfica, de natureza básica, com abordagem qualitativa e finalidade exploratória**. O recorte abrange a reconstrução de funções de software. A dupla analisará resultados publicados, sem executar os experimentos, treinar modelos ou desenvolver um descompilador.
+
+### Estudos selecionados
+
+| Estudo empírico | Foco da leitura |
+| --- | --- |
+| [LLM4Decompile](https://doi.org/10.18653/v1/2024.emnlp-main.203) — Tan et al. (2024) | Como os autores avaliam a descompilação direta e o refinamento do código produzido pelo Ghidra. |
+| [SK2Decompile](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9132583dd869acb0cafeb0ed25eb031a-Abstract-Conference.html) — Tan et al. (2026) | Como os autores avaliam a recuperação da estrutura do programa e a escolha de nomes para os identificadores. |
+| [DecompileBench](https://doi.org/10.18653/v1/2025.findings-acl.1194) — Gao et al. (2025) | Como os autores comparam a compreensão do código e a correção funcional em funções extraídas de programas reais. |
+
+A revisão [Potential and Challenges of Large Language Models for Reverse Engineering](https://arxiv.org/abs/2509.21821v2), de Hu et al. (versão 2, 2026), servirá de apoio teórico e ficará fora da comparação empírica.
+
+### Procedimento de análise
+
+1. Registrar, para cada estudo, o método, as funções avaliadas, as ferramentas comparadas e as limitações relatadas.
+2. Anotar cada resultado com a página ou tabela de origem. Separar recompilação, testes funcionais e legibilidade sempre que a publicação apresentar esses dados individualmente.
+3. Preservar os indicadores conjuntos. Por exemplo, quando a reexecutabilidade exigir que o código recompile e passe nos testes, registrar a taxa como uma única medida.
+4. Distinguir os critérios que os autores não avaliaram daqueles que avaliaram sem informar o resultado. Conferir os registros em dupla e resolver divergências pela releitura das fontes.
+5. Sintetizar as conclusões de cada estudo no contexto em que os dados foram obtidos. Evitar classificar ferramentas por percentuais obtidos em condições diferentes.
+
+## Organização prevista do repositório
+
+Nesta etapa, o README apresenta o plano de pesquisa. A dupla acrescentará os materiais à medida que o trabalho avançar.
+
+| Pasta prevista | Conteúdo |
+| --- | --- |
+| `referencias/` | Referências bibliográficas e links das publicações. |
+| `leituras/` | Anotações de cada estudo com indicação das páginas e tabelas consultadas. |
+| `analise/` | Quadro comparativo e síntese dos resultados e das limitações. |
+| `artigo/` | Versões do texto do TCC. |
+
+## Cronograma de 2027
+
+| Período | Atividade |
+| --- | --- |
+| Fevereiro a março | Aprofundamento do referencial teórico |
+| Março a maio | Leitura e registro no quadro comparativo |
+| Maio a julho | Conferência do quadro e análise dos resultados |
+| Junho a setembro | Escrita do artigo |
+| Agosto a outubro | Revisão com o orientador |
+| Outubro a novembro | Entrega e apresentação |
